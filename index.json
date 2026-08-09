@@ -160,6 +160,27 @@
           "url": "https://github.com/pom-vrc/503/releases/download/dev.zeroscalecutter-1.0.0/dev.zeroscalecutter-1.0.0.zip"
         }
       }
+    },
+    "dev.seamweld": {
+      "versions": {
+        "1.0.0": {
+          "name": "dev.seamweld",
+          "version": "1.0.0",
+          "displayName": "Seam Weld",
+          "description": "Non-destructive tool that removes the shading seam between two or more separate Skinned Mesh Renderers (e.g. a face mesh and a body mesh meant to read as one surface) by blending normals and tangents across boundary vertices that occupy nearly the same position, and snapping those positions together. Vertex count, UVs, bone weights, blend shapes and materials are never touched, and the renderers are not merged. Assign any Skinned Mesh Renderers you like in the inspector - nothing is hardcoded. Includes a live scene preview. English/Japanese UI. Built on NDMF, so nothing is touched until you enter Play mode or upload.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "pom-vrc"
+          },
+          "vpmDependencies": {
+            "nadena.dev.ndmf": ">=1.14.3",
+            "com.vrchat.base": ">=3.10.0",
+            "com.vrchat.avatars": ">=3.10.0"
+          },
+          "url": "https://github.com/pom-vrc/503/releases/download/dev.seamweld-1.0.0/dev.seamweld-1.0.0.zip"
+        }
+      }
     }
   }
 }

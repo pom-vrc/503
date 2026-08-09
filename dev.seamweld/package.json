@@ -1,0 +1,20 @@
+{
+  "name": "dev.seamweld",
+  "version": "1.0.0",
+  "displayName": "Seam Weld",
+  "description": "Non-destructive NDMF component that removes the shading seam between two or more separate Skinned Mesh Renderers (e.g. a face mesh and a body mesh that are meant to read as one surface) by blending normals and tangents across boundary vertices that occupy the same position, and snapping those positions together. Vertex count, UVs, bone weights, blend shapes, and materials are never touched, so each mesh keeps its own textures. Add 'Seam Weld Target' to any GameObject, assign two or more Skinned Mesh Renderers, and use the inspector's live preview or the build-time (Play mode / upload) pass. A bake button is also available to save the result as real assets.",
+  "unity": "2022.3",
+  "license": "MIT",
+  "keywords": [
+    "vrchat",
+    "avatar-optimization",
+    "skinned-mesh",
+    "seam",
+    "normals"
+  ],
+  "author": {
+    "name": "pom-vrc",
+    "url": "https://github.com/pom-vrc"
+  },
+  "vpmDependencies": {}
+}
