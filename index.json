@@ -181,6 +181,27 @@
           "url": "https://github.com/pom-vrc/503/releases/download/dev.seamweld-1.0.0/dev.seamweld-1.0.0.zip"
         }
       }
+    },
+    "dev.skinnedmeshatlaser2": {
+      "versions": {
+        "1.0.0": {
+          "name": "dev.skinnedmeshatlaser2",
+          "version": "1.0.0",
+          "displayName": "Skinned Mesh Atlaser 2",
+          "description": "Non-destructive material/texture atlaser for VRChat avatars with full control over what combines into what. Define target materials (shader/settings templates), assign any material to any target - or press Guess Groups to sort opaque / cutout / transparent / fur materials automatically and then adjust. Main textures and every other texture slot the target shader shares (normal maps, masks, emission, shadow textures...) are packed into per-slot atlases; the target's own shader settings and toggles are kept. Built on NDMF, so nothing is touched until you enter Play mode or upload.",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "pom-vrc"
+          },
+          "vpmDependencies": {
+            "nadena.dev.ndmf": ">=1.14.3",
+            "com.vrchat.base": ">=3.10.0",
+            "com.vrchat.avatars": ">=3.10.0"
+          },
+          "url": "https://github.com/pom-vrc/503/releases/download/dev.skinnedmeshatlaser2-1.0.0/dev.skinnedmeshatlaser2-1.0.0.zip"
+        }
+      }
     }
   }
 }

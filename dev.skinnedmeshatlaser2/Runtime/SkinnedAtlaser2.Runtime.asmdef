@@ -1,0 +1,16 @@
+{
+    "name": "SkinnedAtlaser2.Runtime",
+    "rootNamespace": "SkinnedAtlaser2.Runtime",
+    "references": [
+        "VRC.SDKBase"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

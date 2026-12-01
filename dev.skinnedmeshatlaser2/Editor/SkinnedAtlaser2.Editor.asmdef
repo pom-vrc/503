@@ -1,0 +1,22 @@
+{
+    "name": "SkinnedAtlaser2.Editor",
+    "rootNamespace": "SkinnedAtlaser2.Editors",
+    "references": [
+        "SkinnedAtlaser2.Runtime",
+        "VRC.SDKBase",
+        "VRC.SDK3A",
+        "nadena.dev.ndmf",
+        "nadena.dev.ndmf.runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
